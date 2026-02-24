@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>things to own</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/theme.js"></script>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="index.html">things to own</a>
+  <nav>
+    <a href="index.html" class="active">items</a>
+    <div class="nav-dropdown">
+      <a href="#" id="categoriesBtn" onclick="toggleDropdown(); return false;">categories</a>
+      <div class="dropdown-menu" id="dropdownMenu"></div>
+    </div>
+    <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()"></button>
+  </nav>
+</header>
+
+<div class="status" id="status">// ready</div>
+
+<main>
+  <section class="post-list" id="postList"></section>
+</main>
+
+<footer>
+  <span>things to own &nbsp;·&nbsp; life lessons ch. 2</span>
+  <span id="footerCount"></span>
+</footer>
+
+<script src="js/items.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/index.js"></script>
+</body>
+</html>
